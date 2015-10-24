@@ -36,7 +36,7 @@ Installation and setup
   2. Activate it after install and it should appear in the Admin Dashboard.
   3. Configure it from the X-Calendar menu in Admin Dashboard. You should see the X-Calendar tab on the Dashboard.
   
-**PHP Everywhere - This plugin enables PHP code in widgets, pages, and posts.**
+**PHP Everywhere - This plugin enables PHP code in widgets, pages, and posts.**  
 Installation and setup
 1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search ""
 
