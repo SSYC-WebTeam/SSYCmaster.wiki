@@ -4,6 +4,22 @@ This is where we will post code documentation, user instructions and Help relate
 
 The **SSYC-WebTeam** group members will collaborate and manage all code and content via the **SSYCmaster** GitHub repository. Remember to sync and test all code on your **Local Development Environment** before you commit.
 
+PLUGIN DOCUMENTATION
+
+Akismet - Anti-spam plugin 
+Installation and setup
+  1. From the Dashboard goto -> Plugins tab Akismet should already be installed. If not click "add new"
+     and search for "Akismet".
+  2. Click the "Activate" link.
+  3. Near the top of the screen click on the activate you Kismet account button.
+  4. Click get your API key.
+  5. Enter your name, email and password (write this down somewhere for reference!)and click the sign in button.
+  6. Pick the Basic(free) version and proceed to next screen.
+  7. You will see a pay slider. Move to $0 and continue.
+  8. A box should appear with the message "Awesome!..." and also a Key# copy and save this key#.
+  9. Go back to the Dashboard -> plugins tab -> enter key "manually enter an API key", click use this key.
+  10. Next screen should show a successful setup message.
+  11. Update and Settings can be configured here.
  
 
 
