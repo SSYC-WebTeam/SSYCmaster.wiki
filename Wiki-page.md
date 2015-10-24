@@ -65,20 +65,20 @@ Most plugins can be installed by downloading.
   3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
-**Updraft Plus - Backup tools.** Installation and setup  
-  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Shortcodes Ultimate"
+**Updraft Plus - Backup tool.** Installation and setup  
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Updraft Plus"
   2. Click "Install Now" and go back to Plugins list.
   3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
 **WP Ultimate Search - Adds a search feature for the site.** Installation and setup  
-  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Shortcodes Ultimate"
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "WP Ultimate Search"
   2. Click "Install Now" and go back to Plugins list.
   3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
 **Image Pro - Adds image gallery and carousel.** Installation and setup  
-  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Shortcodes Ultimate"
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Image Pro"
   2. Click "Install Now" and go back to Plugins list.
   3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
