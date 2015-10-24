@@ -8,12 +8,11 @@ PLUGIN DOCUMENTATION
  
 **NOTE**
 Most plugins can be installed by downloading.  
-1. Download the plugin ".zip" file.
-2. Unzip the file by double clicking or right click and extract.  
-3. In your Admin Dashboard goto Plugins -> Add New -> Add Plugins -> Upload plugins and Upload the unzipped files you downloaded.  
-4. Activate the plugin. You should now see it in your Dashboard in the list of Plugins.  
+1. Download the plugin ".zip" file.  
+2. In your Dashboard goto Plugins -> Add New -> Add Plugins -> Upload plugins and Upload the .zip file you   downloaded.  
+3. Activate the plugin. You should now see a new menu in your Dashboard for the plugin.  
 
-**Plugins requested for this site.  
+**Plugin requested for this site.  
 
 Akismet - Anti-spam plugin 
 Installation and setup
@@ -30,8 +29,43 @@ Installation and setup
   10. Next screen should show a successful setup message.
   11. Update and Settings can be configured here.
 
-Contact Form 7 - 
+X Calendar Plus - 
+Installation and setup
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "X Calendar Plus"
+  2. Activate it after install and it should appear in the Admin Dashboard.
+  3. Configure it from the X-Calendar menu in Admin Dashboard. You should see the X-Calendar tab on the Dashboard.
+  You will notice the calendar as it will display on the front end.
+  Click on the day number to add an event.
+  Select your color scheme to fit your website
+  
+PHP Everywhere - This plugin enables PHP code in widgets, pages, and posts.
+Installation and setup
+1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search ""
 
+
+Short Codes Ultimate -
+Installation and setup
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search ""
+
+
+Subscriber Form - 
+Installation and setup
+  1. From the Dashboard go to -> Plugins tab
+
+
+Updraft Plus - 
+Installation and setup
+  1. From the Dashboard go to -> Plugins tab
+
+
+WP Ultimate Search - 
+Installation and setup
+  1. From the Dashboard go to -> Plugins tab
+
+
+Image Pro - 
+Installation and setup
+  1. From the Dashboard go to -> Plugins tab
 
 
 
