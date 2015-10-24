@@ -8,9 +8,10 @@ PLUGIN DOCUMENTATION
  
 **NOTE**
 Most plugins can be installed by downloading.  
-1. Download the plugin ".zip" file.  
-2. In your Dashboard goto Plugins -> Add New -> Add Plugins -> Upload plugins and Upload the .zip file you   downloaded.  
-3. Activate the plugin. You should now see a new menu in your Dashboard for the plugin.  
+1. Download the plugin ".zip" file.
+2. Unzip the file by double clicking it(Mac users) or right clicking and extracting files(PC users).  
+3. In your Dashboard goto Plugins -> Add New -> Add Plugins -> Upload plugins and Upload the unzipped file you  downloaded.  
+4. Activate the plugin. You should now see it in the Dashboard on your Plugins list.  
 
 **Plugin requested for this site.  
 
