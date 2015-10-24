@@ -15,7 +15,8 @@ Most plugins can be installed by downloading.
 
 **Plugins requested to create desired functionality.  
 
-**Akismet** - Anti-spam plugin. Installation and setup
+**Akismet** - Anti-spam plugin.  
+Installation and setup  
   1. From the Dashboard goto -> Plugins tab Akismet should already be installed. If not click "add new",
      search for "Akismet", install and proceed to step 2.
   2. Click the "Activate" link below the plugin name.
@@ -29,13 +30,14 @@ Most plugins can be installed by downloading.
   10. Next screen should show a successful setup message.
   11. Update and Settings can be configured here.
 
-**X Calendar Plus** - Adds a Calendar to site. Installation and setup
+**X Calendar Plus** - Adds a Calendar to site.  
+Installation and setup  
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "X Calendar Plus"
   2. Click the "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list.
   3. Configure it from the X-Calendar menu in Admin Dashboard. You should see the X-Calendar tab on the Dashboard.
   
-**PHP Everywhere** - Enables PHP code in widgets, pages, and posts. Installation and setup  
-
+**PHP Everywhere** - Enables PHP code in widgets, pages, and posts.  
+Installation and setup    
 1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "PHP Everywhere" 
 2. Install and activate plugin.  
 3. After you install and activate you will be able to insert your php code on your pages posts and widgets.  
@@ -45,7 +47,8 @@ Most plugins can be installed by downloading.
 7. Use the shortcode "[php_everywhere]" where you want code to run.  
 
 
-**Contact Form 7** - Adds a customizable contact form. Installation and setup  
+**Contact Form 7** - Adds a customizable contact form.  
+Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Contact Form 7"
   2. Click "Install Now" and go back to Plugins list.
   3. Activate plugin.
@@ -53,31 +56,36 @@ Most plugins can be installed by downloading.
   4. Click the "Edit" link to configure the Form.
   5. Copy and paste the shortcode shown in the list where needed. 
 
-**Shortcodes Ultimate** - Adds a menu of shortcode features to the editing tools. Installation and setup
+**Shortcodes Ultimate** - Adds a menu of shortcode features to the editing tools.  
+Installation and setup  
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Shortcodes Ultimate"
   2. Click "Install Now" and go back to Plugins list.
   3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
-**Subscriber Form 7** - Adds contact forms with Emailchimp features. Installation and setup  
+**Subscriber Form 7** - Adds contact forms with Emailchimp features.  
+Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Subscriber Form 7"
   2. Click "Install Now" and go back to Plugins list.
   3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
-**Updraft Plus** - Backup tool. Installation and setup  
+**Updraft Plus** - Backup tool.   
+Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Updraft Plus"
   2. Click "Install Now" and go back to Plugins list.
   3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
-**WP Ultimate Search** - Adds a search feature for the site. Installation and setup  
+**WP Ultimate Search** - Adds a search feature for the site.  
+Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "WP Ultimate Search"
   2. Click "Install Now" and go back to Plugins list.
   3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
-**Image Pro** - Adds image gallery and carousel. Installation and setup  
+**Image Pro** - Adds image gallery and carousel.  
+Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Image Pro"
   2. Click "Install Now" and go back to Plugins list.
   3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
