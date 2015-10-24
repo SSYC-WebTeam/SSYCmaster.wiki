@@ -10,7 +10,9 @@ PLUGIN DOCUMENTATION
 Most plugins can be installed by downloading.  
 1. Download the plugin ".zip" file.  
 2. In your Dashboard goto Plugins -> Add New -> Add Plugins -> Upload plugins and Upload the .zip file you   downloaded.  
-3. Activate the plugin. You should now see a new menu in your Dashboard.  
+3. Activate the plugin. You should now see a new menu in your Dashboard for the plugin.  
+
+**Plugin requested for this site.  
 
 Akismet - Anti-spam plugin 
 Installation and setup
