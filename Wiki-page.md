@@ -61,33 +61,62 @@ Installation and setup
 Installation and setup  
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Shortcodes Ultimate"
   2. Click "Install Now" and go back to Plugins list.
-  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
+  3. Click "Activate" link below the plugin name. It should now appear below Settings in the left sidebar of the Dashboard.  
+  4. Click on "<>Shortcodes" to configure settings, see examples and customize CSS.
 
 
-**Subscriber Form 7** - Adds contact forms with Emailchimp features.  
+**Mailchimp subscribe Form ** - Adds contact forms with Emailchimp features.  
 Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Subscriber Form 7"
   2. Click "Install Now" and go back to Plugins list.
-  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
-
+  3. Click "Activate" link below the plugin name. "SM form" should appear in the Dashboard menu under settings.  
+  4. Create new form by clicking "SM form" menu.  
+  5. Use the shortcode shown in the options panel to add the form in posts.  
 
 **Updraft Plus** - Backup tool.   
 Installation and setup    
-  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Updraft Plus"
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and lookup "Updraft Plus"
   2. Click "Install Now" and go back to Plugins list.
-  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
+  3. Click "Activate" link below the plugin name.  
+  4. From the Dashboard -> Settings -> find "Updraft  Plus".  
+  5. Click setting to backup, restore, clone/migrate or to configure.
 
 
 **WP Ultimate Search** - Adds a search feature for the site.  
 Installation and setup    
-  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "WP Ultimate Search"
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and lookup "WP Ultimate Search"
   2. Click "Install Now" and go back to Plugins list.
-  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
+  3. Click "Activate" link below the plugin name.  
+  4. From the Dashboard -> Settings to configure.   
 
 
 **Image Pro** - Adds image gallery and carousel.  
 Installation and setup    
-  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Image Pro"
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins lookup "Image Pro"
+  2. Click "Install Now" and go back to Plugins list.
+  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list.  
+
+**Custom User Registration Form Builder** - Adds image gallery and carousel.  
+Installation and setup    
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins lookup "Custom User Registration Form Builder"
+  2. Click "Install Now" and go back to Plugins list.
+  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list.  
+
+**Login Page Styler** - Adds image gallery and carousel.  
+Installation and setup    
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins lookup "Login Page Styler"
+  2. Click "Install Now" and go back to Plugins list.
+  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list.  
+
+**National Weather Service Alerts** - Adds image gallery and carousel.  
+Installation and setup    
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins lookup "National Weather Service Alerts"
+  2. Click "Install Now" and go back to Plugins list.
+  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list.   
+
+**US Weather Widget** - Adds image gallery and carousel.  
+Installation and setup    
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins lookup "US Weather Widget"
   2. Click "Install Now" and go back to Plugins list.
   3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
