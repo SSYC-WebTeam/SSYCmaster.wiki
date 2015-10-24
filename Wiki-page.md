@@ -65,7 +65,7 @@ Installation and setup
   4. Click on "<>Shortcodes" to configure settings, see examples and customize CSS.
 
 
-**Mailchimp subscribe Form ** - Adds contact forms with Emailchimp features.  
+**Mailchimp subscribe Form** - Adds contact forms with Emailchimp features.  
 Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Subscriber Form 7"
   2. Click "Install Now" and go back to Plugins list.
