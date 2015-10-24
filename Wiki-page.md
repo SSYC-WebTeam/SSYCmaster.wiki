@@ -15,7 +15,7 @@ Most plugins can be installed by downloading.
 
 **Plugin requested for this site.  
 
-Akismet - Anti-spam plugin 
+**Akismet - Anti-spam plugin** 
 Installation and setup
   1. From the Dashboard goto -> Plugins tab Akismet should already be installed. If not click "add new",
      search for "Akismet", install and proceed to step 2.
@@ -30,41 +30,38 @@ Installation and setup
   10. Next screen should show a successful setup message.
   11. Update and Settings can be configured here.
 
-X Calendar Plus - 
+**X Calendar Plus - Adds a Calendar to site**
 Installation and setup
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "X Calendar Plus"
   2. Activate it after install and it should appear in the Admin Dashboard.
   3. Configure it from the X-Calendar menu in Admin Dashboard. You should see the X-Calendar tab on the Dashboard.
-  You will notice the calendar as it will display on the front end.
-  Click on the day number to add an event.
-  Select your color scheme to fit your website
   
-PHP Everywhere - This plugin enables PHP code in widgets, pages, and posts.
+**PHP Everywhere - This plugin enables PHP code in widgets, pages, and posts.**
 Installation and setup
 1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search ""
 
 
-Short Codes Ultimate -
+**Short Codes Ultimate - **
 Installation and setup
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search ""
 
 
-Subscriber Form - 
+**Subscriber Form - **
 Installation and setup
   1. From the Dashboard go to -> Plugins tab
 
 
-Updraft Plus - 
+**Updraft Plus - **
 Installation and setup
   1. From the Dashboard go to -> Plugins tab
 
 
-WP Ultimate Search - 
+**WP Ultimate Search - **
 Installation and setup
   1. From the Dashboard go to -> Plugins tab
 
 
-Image Pro - 
+**Image Pro - **
 Installation and setup
   1. From the Dashboard go to -> Plugins tab
 
