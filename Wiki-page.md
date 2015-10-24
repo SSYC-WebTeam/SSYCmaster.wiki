@@ -5,6 +5,12 @@ This is where we will post code documentation, user instructions and Help relate
 The **SSYC-WebTeam** group members will collaborate and manage all code and content via the **SSYCmaster** GitHub repository. Remember to sync and test all code on your **Local Development Environment** before you commit.
 
 PLUGIN DOCUMENTATION
+ 
+**NOTE**
+Most plugins can be installed by downloading.
+1. Download the plugin ".zip" file.
+2. In your Dashboard goto Plugins -> Add New -> Add Plugins -> Upload plugins and Upload the .zip file you   downloaded.
+3. Activate the plugin. You should now see a new menu in your Dashboard
 
 Akismet - Anti-spam plugin 
 Installation and setup
