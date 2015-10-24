@@ -33,32 +33,55 @@ Installation and setup
 **X Calendar Plus - Adds a Calendar to site**
 Installation and setup
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "X Calendar Plus"
-  2. Activate it after install and it should appear in the Admin Dashboard.
+  2. Click the "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list.
   3. Configure it from the X-Calendar menu in Admin Dashboard. You should see the X-Calendar tab on the Dashboard.
   
-**PHP Everywhere - This plugin enables PHP code in widgets, pages, and posts.**  Installation and setup
-1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search ""
+**PHP Everywhere - Enables PHP code in widgets, pages, and posts.**  Installation and setup
+1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "PHP Everywhere"
+2. Install and activate plugin.
+3. After you install and activate you will be able to insert your php code on your pages posts and widgets.
+4. From the Dashboard go to -> Pages
+5. When your mouse curser is hovered on the page you would like to edit you will see the edit link. Click it.
+6. In the right sidebar you will see the PHP Everywhere widget with directions.
+7. Use the shortcode "[php_everywhere]" where you want code to run.
 
 
-**Short Codes Ultimate - **
-Installation and setup
-  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search ""
+**Contact Form 7 - Adds a customizable contact form** Installation and setup  
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Contact Form 7"
+  2. Click "Install Now" and go back to Plugins list.
+  3. Activate plugin.
+  4. Under the Contact Form 7 click Settings link to use and configure.
+  4. Click the "Edit" link to configure the Form.
+  5. Copy and paste the shortcode shown in the list where needed. 
+
+**Shortcodes Ultimate - Adds a menu of shortcode features to the editing tools** Installation and setup
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Shortcodes Ultimate"
+  2. Click "Install Now" and go back to Plugins list.
+  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
-**Subscriber Form - ** Installation and setup  
-  1. From the Dashboard go to -> Plugins tab
+**Subscriber Form 7 - Adds contact forms with Emailchimp features** Installation and setup  
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Subscriber Form 7"
+  2. Click "Install Now" and go back to Plugins list.
+  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
-**Updraft Plus - ** Installation and setup  
-  1. From the Dashboard go to -> Plugins tab
+**Updraft Plus - Backup tools** Installation and setup  
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Shortcodes Ultimate"
+  2. Click "Install Now" and go back to Plugins list.
+  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
-**WP Ultimate Search - ** Installation and setup  
-  1. From the Dashboard go to -> Plugins tab
+**WP Ultimate Search - Adds a search feature for the site** Installation and setup  
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Shortcodes Ultimate"
+  2. Click "Install Now" and go back to Plugins list.
+  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
-**Image Pro - ** Installation and setup  
-  1. From the Dashboard go to -> Plugins tab
+**Image Pro - Adds image gallery and carousel** Installation and setup  
+  1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins and search "Shortcodes Ultimate"
+  2. Click "Install Now" and go back to Plugins list.
+  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
 
 
 
