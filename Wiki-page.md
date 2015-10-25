@@ -94,31 +94,36 @@ Installation and setup
 Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins lookup "Image Pro"
   2. Click "Install Now" and go back to Plugins list.
-  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list.  
+  3. Click "Activate" link below the plugin name. 
+  4. After uploading image Image Pro setting will be shown.  
 
-**Custom User Registration Form Builder** - Adds image gallery and carousel.  
+**Custom User Registration Form Builder** - Creates custom registration forms and email handler.  
 Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins lookup "Custom User Registration Form Builder"
   2. Click "Install Now" and go back to Plugins list.
-  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list.  
+  3. Click "Activate" link below the plugin name. It should now appear in the left sidebar of Dashboard.
 
-**Login Page Styler** - Adds image gallery and carousel.  
+**Login Page Styler** - Creates a customizable login page .  
 Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins lookup "Login Page Styler"
   2. Click "Install Now" and go back to Plugins list.
   3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list.  
 
-**National Weather Service Alerts** - Adds image gallery and carousel.  
+**National Weather Service Alerts** - Adds current weather alerts and also integrates with google maps.  
 Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins lookup "National Weather Service Alerts"
   2. Click "Install Now" and go back to Plugins list.
-  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list.   
+  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard under settings.
+  4. Next go to the NWS Alerts settings page and click Build Database Tables.
 
-**US Weather Widget** - Adds image gallery and carousel.  
+**US Weather Widget** - Adds a widget with current weather information.  
 Installation and setup    
   1. From the Dashboard go to -> Plugins tab -> Add New -> Search Plugins lookup "US Weather Widget"
   2. Click "Install Now" and go back to Plugins list.
-  3. Click "Activate" link below the plugin name. It should now appear in the Dashboard in your Plugins list. 
+  3. Click "Activate" link below the plugin name.
+  4. Next go to the NWS Alerts settings page to finish the install.
+  5. Click Build Database Tables and complete setup.
+  6. Go to Appearance -> Widgets to customize.
 
 
 
