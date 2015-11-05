@@ -24,15 +24,15 @@ Updated WordPress Plugins on Server
   BackUpWordPress will back up entire site including your database and all your files on a schedule that suits you.
   https://wordpress.org/plugins/backupwordpress/
 
-• Akismet
+• Akismet:
   Akismet checks your comments against the Akismet Web service to see if they look like spam or not.
   https://wordpress.org/plugins/akismet/
 
-• Relevanssi
+• Relevanssi:
   Relevanssi replaces the standard WordPress search with a better search engine, with lots of features and configurable options.
   https://wordpress.org/plugins/relevanssi/
 
-• SEO: Yoast SEO
+• Yoast SEO:
   Improve the WordPress SEO: Write better content and have a fully optimized WordPress site using Yoast SEO plugin.
   https://wordpress.org/plugins/wordpress-seo/
   
